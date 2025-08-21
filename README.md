@@ -1,6 +1,6 @@
 # 🚦 Traffic Flow & Noise Prediction using Machine Learning
 
-Hi, I’m Ajay 👋  
+Hi, I’m Aditya Naga Sai Laxman 👋  
 This repository contains my project **“An Aggregation Approach to Short-Term Traffic Flow Prediction”**, where I explored how different traffic conditions contribute to **urban noise pollution** and built predictive models to estimate noise levels.
 
 ---
@@ -57,10 +57,10 @@ I tested a wide range of algorithms, from simple regressions to ensemble methods
 ## 📌 How to Run
 ```bash
 # Clone the repository
-git clone https://github.com/ajay9704/traffic-flow-prediction.git
+git clone https://github.com/imaditya55/Traffic_flow_prediction.git
 
 # Navigate into the project
-cd traffic-flow-prediction
+cd Traffic_flow_prediction
 
 # Install dependencies
 pip install -r requirements.txt
@@ -72,9 +72,14 @@ python main.py
 ---
 
 ## 📬 Connect with Me
-- **LinkedIn**: [linkedin.com/in/budida-ajay](https://linkedin.com/in/budida-ajay)  
-- **GitHub**: [github.com/ajay9704](https://github.com/ajay9704)
+- **LinkedIn**: [linkedin.com/in/bussa-aditya-naga-sai-laxman](https://www.linkedin.com/in/bussa-aditya-naga-sai-laxman-15850928a/)  
+- **GitHub**: [github.com/imaditya55](https://github.com/imaditya55)
 
 ---
 
 ✨ Thanks for checking out my project! If you find it interesting, feel free to ⭐ this repo.
+
+
+
+
+
